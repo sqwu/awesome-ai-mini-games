@@ -7,17 +7,18 @@ Thanks for helping make this list better! This guide covers what belongs here an
 This is a curated list of **small, casual, and puzzle mini-games** made with AI. A good submission:
 
 - Is a **mini-game** — arcade, puzzle, casual, or a short playable experience. Big open-world games and non-game 3D scenes generally don't belong here (a small playable demo of one is fine).
-- Was made primarily by an **Astra** model (for 3D) or a **Gemini** model (for 2D). Other models are out of scope for this particular list.
+- Was made primarily by **any AI model** — OpenAI (Astra / GPT), Google (Gemini), Anthropic (Claude), xAI (Grok), local or open models, or a mix. The list is deliberately **model-agnostic**.
+- Is in **any dimension** — 2D, 2.5D, or 3D. The list is deliberately **dimension-agnostic**.
 - Has a **working link** — a playable browser build is ideal; a public build video/post is acceptable when no playable version exists.
 - Is **popular or notable** — high engagement (likes, views, players), an official model launch demo, or otherwise a standout example.
 
 ## How to add an entry
 
-1. Pick the correct section: **Astra — 3D Mini Games** or **Gemini — 2D Mini Games**, then the most specific sub-section.
+1. Pick the correct **game-type section** (e.g. Puzzle & Logic, Arcade Classics, Racing & Driving, Casual & Cozy) and, if relevant, note the model and dimension in the entry.
 2. Follow the existing format:
 
    ```
-   - **[Game Name](play-url)** — One-line description of gameplay. `Model` · by @author
+   - **[Game Name](play-url)** — One-line description of gameplay. `Model` · 2D/2.5D/3D · by @author
    ```
 
 3. When there is no playable build, use the post/video URL and add *[video]* or *[play link pending]*.
@@ -28,7 +29,7 @@ This is a curated list of **small, casual, and puzzle mini-games** made with AI.
 
 - [ ] The link works and opens the actual game (or its build post).
 - [ ] The game is a mini-game, not a large or non-game project.
-- [ ] The model (Astra or Gemini) is correctly identified.
+- [ ] The model (Astra, Gemini, Claude, Grok, or other) and dimension (2D/2.5D/3D) are correctly identified.
 - [ ] The entry is in the right section and follows the format.
 - [ ] You did not duplicate an existing entry.
 
